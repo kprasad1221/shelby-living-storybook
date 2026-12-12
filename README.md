@@ -1,9 +1,26 @@
-# Cuddle Warriors
-### Building an expressive 3D companion with Shelby
+# Expressive 3D Companions
+
+*From a script and moodboard to a living, interactive character.*
+
+Build a 3D pet and the world it lives in. Start with a few lines of story and a handful of images. Sculpt the character with the included Python tools, then use Three.js to give it animated expressions, a voice and a way to respond to your touch.
 
 [Pet Shelby at Valley Windworks](https://pet-shelby.shudoof.chatgpt.site) · [Download the workshop](https://github.com/kprasad1221/shelby-living-storybook/archive/refs/heads/cuddle-warriors.zip) · [Start with an illustration](field/01-reference.md) · [Record a teaser](field/08-film.md)
 
-Stroke a cheek, hold still and lift your hand. Wait for the peek. Come back when she asks. That short exchange is the heart of the project. The same hand means something different the second time.
+## Meet Shelby the Squishy Squiggle
+
+Shelby is the first companion in the **Cuddle Warriors** series. At Valley Windworks, she has a picnic blanket, a basket of berries and a daisy she likes to check on.
+
+Stroke her cheek, hold still and lift your hand. Wait for her to look up and ask for one more pat. When you come back, she meets you halfway.
+
+## From story to interaction
+
+| Start with | Build | Try it with Shelby |
+| --- | --- | --- |
+| A moodboard and character sheet | [A recognizable silhouette and a face that moves with it](field/02-form.md) | Orbit the blanket and watch her eyes in profile. |
+| A place in the story | [A 3D world with depth, light and weather](field/06-world.md) | Wait for the wind to ripple through the grass and lift her nose. |
+| A line of dialogue | [Animated behaviors and short-term memory](field/05-performance.md) | Watch what happens before and after “One more?” |
+| A gesture | [Touch](field/03-touch.md) and [feeding](field/04-berries.md) | Try a slow tummy rub, then a tickle. Offer half a honey berry. |
+| A description of her voice | [Character sounds and an environmental mix](field/07-sound.md) | Listen for the difference between settling into a palm and asking it to come back. |
 
 This branch collects the character work behind the V12 picnic, from sculpting and eye contact to the timing of the last little taste of honey. The workshop runs locally with a generated model, procedural hills, a practice light rig and synthesized test tones. The public picnic above has the finished scenery, painted details, lighting and Daydream mix. Original paintings, recordings and personal playtests stay outside this branch.
 
