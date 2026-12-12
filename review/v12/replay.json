@@ -1,0 +1,1133 @@
+{
+  "touches": [
+    {
+      "zone": "head",
+      "duration": 0.15,
+      "track": [
+        "delighted@0.02",
+        "sleepy@0.92",
+        "happy@1.78",
+        "resting@2.87"
+      ],
+      "requests": [
+        "peep"
+      ],
+      "intent": "pat",
+      "ending": "slow peek"
+    },
+    {
+      "zone": "cheek",
+      "duration": 0.15,
+      "track": [
+        "affectionate@0.02",
+        "bashful@1.10",
+        "happy@2.17",
+        "resting@2.87"
+      ],
+      "requests": [],
+      "intent": "cheek",
+      "ending": "tuck"
+    },
+    {
+      "zone": "tummy",
+      "duration": 0.15,
+      "track": [
+        "content@0.02",
+        "happy@2.17",
+        "resting@2.87"
+      ],
+      "requests": [],
+      "intent": "rub",
+      "ending": "breathe"
+    },
+    {
+      "zone": "chin",
+      "duration": 0.15,
+      "track": [
+        "affectionate@0.02",
+        "happy@2.17",
+        "resting@2.87"
+      ],
+      "requests": [
+        "breath"
+      ],
+      "intent": "chin",
+      "ending": "breathe"
+    },
+    {
+      "zone": "back",
+      "duration": 0.15,
+      "track": [
+        "content@0.02",
+        "curious@0.35",
+        "happy@2.17",
+        "resting@2.87"
+      ],
+      "requests": [],
+      "intent": "back",
+      "ending": "over shoulder"
+    },
+    {
+      "zone": "nose",
+      "duration": 0.15,
+      "track": [
+        "surprised@0.02",
+        "curious@0.35",
+        "happy@2.17",
+        "resting@2.87"
+      ],
+      "requests": [
+        "sniff"
+      ],
+      "intent": "nose",
+      "ending": "peek"
+    },
+    {
+      "zone": "head",
+      "duration": 0.8,
+      "track": [
+        "delighted@0.02",
+        "content@0.62",
+        "happy@2.63",
+        "resting@2.87"
+      ],
+      "requests": [],
+      "intent": "stroke",
+      "ending": "lower"
+    },
+    {
+      "zone": "cheek",
+      "duration": 0.8,
+      "track": [
+        "affectionate@0.02",
+        "hopeful@1.67",
+        "bashful@3.35",
+        "resting@4.07"
+      ],
+      "requests": [
+        "glide",
+        "cotton",
+        "murmur",
+        "question"
+      ],
+      "intent": "cheek",
+      "ending": "follow"
+    },
+    {
+      "zone": "tummy",
+      "duration": 0.8,
+      "track": [
+        "content@0.02",
+        "happy@2.63",
+        "resting@2.87"
+      ],
+      "requests": [],
+      "intent": "rub",
+      "ending": "breathe"
+    },
+    {
+      "zone": "chin",
+      "duration": 0.8,
+      "track": [
+        "affectionate@0.02",
+        "happy@2.63",
+        "resting@2.87"
+      ],
+      "requests": [
+        "breath"
+      ],
+      "intent": "chin",
+      "ending": "breathe"
+    },
+    {
+      "zone": "back",
+      "duration": 0.8,
+      "track": [
+        "content@0.02",
+        "curious@0.82",
+        "happy@2.63",
+        "resting@2.87"
+      ],
+      "requests": [],
+      "intent": "back",
+      "ending": "over shoulder"
+    },
+    {
+      "zone": "nose",
+      "duration": 0.8,
+      "track": [
+        "surprised@0.02",
+        "curious@0.43",
+        "happy@2.63",
+        "resting@2.87"
+      ],
+      "requests": [
+        "sniff"
+      ],
+      "intent": "nose",
+      "ending": "peek"
+    }
+  ],
+  "picnics": [
+    {
+      "flavor": "fresh",
+      "honey": false,
+      "count": 1,
+      "requests": [
+        "whole",
+        "cotton"
+      ],
+      "track": [
+        "happy@0.02",
+        "content@2.95",
+        "happy@4.58",
+        "curious@5.05",
+        "happy@5.92",
+        "affectionate@6.78"
+      ],
+      "events": [
+        {
+          "at": 2.95,
+          "id": 3,
+          "event": "bite",
+          "piece": 0,
+          "left": 0,
+          "finish": "still"
+        }
+      ]
+    },
+    {
+      "flavor": "fresh",
+      "honey": false,
+      "count": 2,
+      "requests": [
+        "divide",
+        "morsel",
+        "morsel",
+        "cotton"
+      ],
+      "track": [
+        "happy@0.02",
+        "content@2.77",
+        "happy@3.90",
+        "hopeful@4.22",
+        "content@5.28",
+        "happy@6.42",
+        "curious@6.73",
+        "happy@7.60",
+        "affectionate@8.47"
+      ],
+      "events": [
+        {
+          "at": 2.767,
+          "id": 4,
+          "event": "bite",
+          "piece": 0,
+          "left": 1,
+          "finish": "still"
+        },
+        {
+          "at": 5.283,
+          "id": 5,
+          "event": "bite",
+          "piece": 1,
+          "left": 0,
+          "finish": "little lift"
+        }
+      ]
+    },
+    {
+      "flavor": "fresh",
+      "honey": false,
+      "count": 4,
+      "requests": [
+        "divide",
+        "divide",
+        "morsel",
+        "morsel",
+        "morsel",
+        "morsel",
+        "cotton"
+      ],
+      "track": [
+        "happy@0.02",
+        "content@2.77",
+        "happy@3.60",
+        "hopeful@3.83",
+        "content@4.90",
+        "happy@5.73",
+        "hopeful@5.97",
+        "content@7.03",
+        "happy@7.87",
+        "hopeful@8.08",
+        "content@9.15",
+        "happy@9.98",
+        "curious@10.20",
+        "happy@11.05",
+        "affectionate@11.93"
+      ],
+      "events": [
+        {
+          "at": 2.767,
+          "id": 5,
+          "event": "bite",
+          "piece": 0,
+          "left": 3,
+          "finish": "still"
+        },
+        {
+          "at": 4.9,
+          "id": 6,
+          "event": "bite",
+          "piece": 1,
+          "left": 2,
+          "finish": "little lift"
+        },
+        {
+          "at": 7.033,
+          "id": 7,
+          "event": "bite",
+          "piece": 2,
+          "left": 1,
+          "finish": "look"
+        },
+        {
+          "at": 9.15,
+          "id": 8,
+          "event": "bite",
+          "piece": 3,
+          "left": 0,
+          "finish": "still"
+        }
+      ]
+    },
+    {
+      "flavor": "fresh",
+      "honey": true,
+      "count": 1,
+      "requests": [
+        "honey",
+        "whole",
+        "second",
+        "murmur",
+        "cotton"
+      ],
+      "track": [
+        "delighted@0.02",
+        "happy@1.45",
+        "content@2.95",
+        "delighted@4.33",
+        "curious@5.43",
+        "happy@6.30",
+        "affectionate@7.17"
+      ],
+      "events": [
+        {
+          "at": 2.95,
+          "id": 4,
+          "event": "bite",
+          "piece": 0,
+          "left": 0,
+          "finish": "still"
+        }
+      ]
+    },
+    {
+      "flavor": "fresh",
+      "honey": true,
+      "count": 2,
+      "requests": [
+        "honey",
+        "divide",
+        "morsel",
+        "second",
+        "morsel",
+        "second",
+        "murmur",
+        "cotton"
+      ],
+      "track": [
+        "delighted@0.02",
+        "happy@1.45",
+        "content@2.77",
+        "delighted@3.80",
+        "hopeful@4.60",
+        "content@5.67",
+        "delighted@6.70",
+        "curious@7.50",
+        "happy@8.35",
+        "affectionate@9.23"
+      ],
+      "events": [
+        {
+          "at": 2.767,
+          "id": 5,
+          "event": "bite",
+          "piece": 0,
+          "left": 1,
+          "finish": "still"
+        },
+        {
+          "at": 5.667,
+          "id": 6,
+          "event": "bite",
+          "piece": 1,
+          "left": 0,
+          "finish": "little lift"
+        }
+      ]
+    },
+    {
+      "flavor": "fresh",
+      "honey": true,
+      "count": 4,
+      "requests": [
+        "honey",
+        "divide",
+        "divide",
+        "morsel",
+        "second",
+        "morsel",
+        "second",
+        "morsel",
+        "second",
+        "morsel",
+        "second",
+        "murmur",
+        "cotton"
+      ],
+      "track": [
+        "delighted@0.02",
+        "happy@1.45",
+        "content@2.77",
+        "delighted@3.58",
+        "hopeful@4.20",
+        "content@5.27",
+        "delighted@6.08",
+        "hopeful@6.70",
+        "content@7.77",
+        "delighted@8.58",
+        "hopeful@9.20",
+        "content@10.27",
+        "delighted@11.08",
+        "curious@11.70",
+        "happy@12.55",
+        "affectionate@13.43"
+      ],
+      "events": [
+        {
+          "at": 2.767,
+          "id": 6,
+          "event": "bite",
+          "piece": 0,
+          "left": 3,
+          "finish": "still"
+        },
+        {
+          "at": 5.267,
+          "id": 7,
+          "event": "bite",
+          "piece": 1,
+          "left": 2,
+          "finish": "little lift"
+        },
+        {
+          "at": 7.767,
+          "id": 8,
+          "event": "bite",
+          "piece": 2,
+          "left": 1,
+          "finish": "look"
+        },
+        {
+          "at": 10.267,
+          "id": 9,
+          "event": "bite",
+          "piece": 3,
+          "left": 0,
+          "finish": "still"
+        }
+      ]
+    },
+    {
+      "flavor": "sour",
+      "honey": false,
+      "count": 1,
+      "requests": [
+        "whole",
+        "sniff",
+        "question",
+        "cotton"
+      ],
+      "track": [
+        "curious@0.02",
+        "content@3.12",
+        "surprised@3.42",
+        "curious@4.35",
+        "happy@6.43",
+        "affectionate@7.30"
+      ],
+      "events": [
+        {
+          "at": 3.117,
+          "id": 3,
+          "event": "bite",
+          "piece": 0,
+          "left": 0,
+          "finish": "still"
+        }
+      ]
+    },
+    {
+      "flavor": "sour",
+      "honey": false,
+      "count": 2,
+      "requests": [
+        "divide",
+        "morsel",
+        "sniff",
+        "morsel",
+        "question",
+        "cotton"
+      ],
+      "track": [
+        "curious@0.02",
+        "content@2.93",
+        "surprised@3.15",
+        "curious@3.83",
+        "content@5.97",
+        "curious@6.70",
+        "happy@8.27",
+        "affectionate@9.15"
+      ],
+      "events": [
+        {
+          "at": 2.933,
+          "id": 4,
+          "event": "bite",
+          "piece": 0,
+          "left": 1,
+          "finish": "still"
+        },
+        {
+          "at": 5.967,
+          "id": 5,
+          "event": "bite",
+          "piece": 1,
+          "left": 0,
+          "finish": "little lift"
+        }
+      ]
+    },
+    {
+      "flavor": "sour",
+      "honey": false,
+      "count": 4,
+      "requests": [
+        "divide",
+        "divide",
+        "morsel",
+        "sniff",
+        "morsel",
+        "morsel",
+        "morsel",
+        "question",
+        "cotton"
+      ],
+      "track": [
+        "curious@0.02",
+        "content@2.93",
+        "surprised@3.12",
+        "curious@3.65",
+        "content@5.58",
+        "curious@6.12",
+        "content@7.88",
+        "curious@8.42",
+        "content@10.17",
+        "curious@10.70",
+        "happy@12.07",
+        "affectionate@12.95"
+      ],
+      "events": [
+        {
+          "at": 2.933,
+          "id": 5,
+          "event": "bite",
+          "piece": 0,
+          "left": 3,
+          "finish": "still"
+        },
+        {
+          "at": 5.583,
+          "id": 6,
+          "event": "bite",
+          "piece": 1,
+          "left": 2,
+          "finish": "little lift"
+        },
+        {
+          "at": 7.883,
+          "id": 7,
+          "event": "bite",
+          "piece": 2,
+          "left": 1,
+          "finish": "look"
+        },
+        {
+          "at": 10.167,
+          "id": 8,
+          "event": "bite",
+          "piece": 3,
+          "left": 0,
+          "finish": "still"
+        }
+      ]
+    },
+    {
+      "flavor": "sour",
+      "honey": true,
+      "count": 1,
+      "requests": [
+        "honey",
+        "whole",
+        "second",
+        "sniff",
+        "murmur",
+        "cotton"
+      ],
+      "track": [
+        "delighted@0.02",
+        "curious@1.45",
+        "content@3.12",
+        "surprised@3.47",
+        "curious@4.53",
+        "happy@6.82",
+        "affectionate@7.68"
+      ],
+      "events": [
+        {
+          "at": 3.117,
+          "id": 4,
+          "event": "bite",
+          "piece": 0,
+          "left": 0,
+          "finish": "still"
+        }
+      ]
+    },
+    {
+      "flavor": "sour",
+      "honey": true,
+      "count": 2,
+      "requests": [
+        "honey",
+        "divide",
+        "morsel",
+        "second",
+        "sniff",
+        "morsel",
+        "second",
+        "murmur",
+        "cotton"
+      ],
+      "track": [
+        "delighted@0.02",
+        "curious@1.45",
+        "content@2.93",
+        "surprised@3.20",
+        "curious@4.03",
+        "content@6.35",
+        "curious@7.27",
+        "happy@9.03",
+        "affectionate@9.92"
+      ],
+      "events": [
+        {
+          "at": 2.933,
+          "id": 5,
+          "event": "bite",
+          "piece": 0,
+          "left": 1,
+          "finish": "still"
+        },
+        {
+          "at": 6.35,
+          "id": 6,
+          "event": "bite",
+          "piece": 1,
+          "left": 0,
+          "finish": "little lift"
+        }
+      ]
+    },
+    {
+      "flavor": "sour",
+      "honey": true,
+      "count": 4,
+      "requests": [
+        "honey",
+        "divide",
+        "divide",
+        "morsel",
+        "second",
+        "sniff",
+        "morsel",
+        "second",
+        "morsel",
+        "second",
+        "morsel",
+        "second",
+        "murmur",
+        "cotton"
+      ],
+      "track": [
+        "delighted@0.02",
+        "curious@1.45",
+        "content@2.93",
+        "surprised@3.15",
+        "curious@3.83",
+        "content@5.95",
+        "curious@6.67",
+        "content@8.62",
+        "curious@9.33",
+        "content@11.28",
+        "curious@12.00",
+        "happy@13.57",
+        "affectionate@14.45"
+      ],
+      "events": [
+        {
+          "at": 2.933,
+          "id": 6,
+          "event": "bite",
+          "piece": 0,
+          "left": 3,
+          "finish": "still"
+        },
+        {
+          "at": 5.95,
+          "id": 7,
+          "event": "bite",
+          "piece": 1,
+          "left": 2,
+          "finish": "little lift"
+        },
+        {
+          "at": 8.617,
+          "id": 8,
+          "event": "bite",
+          "piece": 2,
+          "left": 1,
+          "finish": "look"
+        },
+        {
+          "at": 11.283,
+          "id": 9,
+          "event": "bite",
+          "piece": 3,
+          "left": 0,
+          "finish": "still"
+        }
+      ]
+    },
+    {
+      "flavor": "favorite",
+      "honey": false,
+      "count": 1,
+      "requests": [
+        "whole",
+        "peep",
+        "cotton"
+      ],
+      "track": [
+        "delighted@0.02",
+        "happy@1.68",
+        "content@2.95",
+        "proud@4.23",
+        "curious@5.05",
+        "happy@5.92",
+        "affectionate@6.78"
+      ],
+      "events": [
+        {
+          "at": 2.95,
+          "id": 3,
+          "event": "bite",
+          "piece": 0,
+          "left": 0,
+          "finish": "still"
+        }
+      ]
+    },
+    {
+      "flavor": "favorite",
+      "honey": false,
+      "count": 2,
+      "requests": [
+        "divide",
+        "morsel",
+        "morsel",
+        "peep",
+        "cotton"
+      ],
+      "track": [
+        "delighted@0.02",
+        "happy@1.68",
+        "content@2.77",
+        "happy@3.90",
+        "hopeful@4.22",
+        "content@5.28",
+        "proud@6.17",
+        "curious@6.73",
+        "happy@7.60",
+        "affectionate@8.47"
+      ],
+      "events": [
+        {
+          "at": 2.767,
+          "id": 4,
+          "event": "bite",
+          "piece": 0,
+          "left": 1,
+          "finish": "still"
+        },
+        {
+          "at": 5.283,
+          "id": 5,
+          "event": "bite",
+          "piece": 1,
+          "left": 0,
+          "finish": "little lift"
+        }
+      ]
+    },
+    {
+      "flavor": "favorite",
+      "honey": false,
+      "count": 4,
+      "requests": [
+        "divide",
+        "divide",
+        "morsel",
+        "morsel",
+        "morsel",
+        "morsel",
+        "peep",
+        "cotton"
+      ],
+      "track": [
+        "delighted@0.02",
+        "happy@1.68",
+        "content@2.77",
+        "happy@3.60",
+        "hopeful@3.83",
+        "content@4.90",
+        "happy@5.73",
+        "hopeful@5.97",
+        "content@7.03",
+        "happy@7.87",
+        "hopeful@8.08",
+        "content@9.15",
+        "proud@9.80",
+        "curious@10.20",
+        "happy@11.05",
+        "affectionate@11.93"
+      ],
+      "events": [
+        {
+          "at": 2.767,
+          "id": 5,
+          "event": "bite",
+          "piece": 0,
+          "left": 3,
+          "finish": "still"
+        },
+        {
+          "at": 4.9,
+          "id": 6,
+          "event": "bite",
+          "piece": 1,
+          "left": 2,
+          "finish": "little lift"
+        },
+        {
+          "at": 7.033,
+          "id": 7,
+          "event": "bite",
+          "piece": 2,
+          "left": 1,
+          "finish": "look"
+        },
+        {
+          "at": 9.15,
+          "id": 8,
+          "event": "bite",
+          "piece": 3,
+          "left": 0,
+          "finish": "still"
+        }
+      ]
+    },
+    {
+      "flavor": "favorite",
+      "honey": true,
+      "count": 1,
+      "requests": [
+        "honey",
+        "whole",
+        "second",
+        "murmur",
+        "cotton"
+      ],
+      "track": [
+        "delighted@0.02",
+        "happy@1.68",
+        "content@2.95",
+        "delighted@4.33",
+        "curious@5.43",
+        "happy@6.30",
+        "affectionate@7.17"
+      ],
+      "events": [
+        {
+          "at": 2.95,
+          "id": 4,
+          "event": "bite",
+          "piece": 0,
+          "left": 0,
+          "finish": "still"
+        }
+      ]
+    },
+    {
+      "flavor": "favorite",
+      "honey": true,
+      "count": 2,
+      "requests": [
+        "honey",
+        "divide",
+        "morsel",
+        "second",
+        "morsel",
+        "second",
+        "murmur",
+        "cotton"
+      ],
+      "track": [
+        "delighted@0.02",
+        "happy@1.68",
+        "content@2.77",
+        "delighted@3.80",
+        "hopeful@4.60",
+        "content@5.67",
+        "delighted@6.70",
+        "curious@7.50",
+        "happy@8.35",
+        "affectionate@9.23"
+      ],
+      "events": [
+        {
+          "at": 2.767,
+          "id": 5,
+          "event": "bite",
+          "piece": 0,
+          "left": 1,
+          "finish": "still"
+        },
+        {
+          "at": 5.667,
+          "id": 6,
+          "event": "bite",
+          "piece": 1,
+          "left": 0,
+          "finish": "little lift"
+        }
+      ]
+    },
+    {
+      "flavor": "favorite",
+      "honey": true,
+      "count": 4,
+      "requests": [
+        "honey",
+        "divide",
+        "divide",
+        "morsel",
+        "second",
+        "morsel",
+        "second",
+        "morsel",
+        "second",
+        "morsel",
+        "second",
+        "murmur",
+        "cotton"
+      ],
+      "track": [
+        "delighted@0.02",
+        "happy@1.68",
+        "content@2.77",
+        "delighted@3.58",
+        "hopeful@4.20",
+        "content@5.27",
+        "delighted@6.08",
+        "hopeful@6.70",
+        "content@7.77",
+        "delighted@8.58",
+        "hopeful@9.20",
+        "content@10.27",
+        "delighted@11.08",
+        "curious@11.70",
+        "happy@12.55",
+        "affectionate@13.43"
+      ],
+      "events": [
+        {
+          "at": 2.767,
+          "id": 6,
+          "event": "bite",
+          "piece": 0,
+          "left": 3,
+          "finish": "still"
+        },
+        {
+          "at": 5.267,
+          "id": 7,
+          "event": "bite",
+          "piece": 1,
+          "left": 2,
+          "finish": "little lift"
+        },
+        {
+          "at": 7.767,
+          "id": 8,
+          "event": "bite",
+          "piece": 2,
+          "left": 1,
+          "finish": "look"
+        },
+        {
+          "at": 10.267,
+          "id": 9,
+          "event": "bite",
+          "piece": 3,
+          "left": 0,
+          "finish": "still"
+        }
+      ]
+    }
+  ],
+  "poses": {
+    "delighted": {
+      "scene": "favorite honey 1",
+      "at": 0.017,
+      "peak": 0.333,
+      "visible": 1.3527,
+      "exit": "happy"
+    },
+    "sleepy": {
+      "scene": "quiet meadow",
+      "at": 79.867,
+      "peak": 79.867,
+      "visible": 9.3687,
+      "exit": "dreaming"
+    },
+    "happy": {
+      "scene": "quiet meadow",
+      "at": 72.883,
+      "peak": 72.883,
+      "visible": 4.4255,
+      "exit": "resting"
+    },
+    "affectionate": {
+      "scene": "chin 0.8",
+      "at": 0.017,
+      "peak": 0.15,
+      "visible": 1.4195,
+      "exit": "happy"
+    },
+    "bashful": {
+      "scene": "quick reversals",
+      "at": 1.65,
+      "peak": 1.65,
+      "visible": 1.2859,
+      "exit": "resting"
+    },
+    "content": {
+      "scene": "quiet meadow",
+      "at": 38.933,
+      "peak": 38.933,
+      "visible": 5.6947,
+      "exit": "curious"
+    },
+    "curious": {
+      "scene": "quiet meadow",
+      "at": 44.617,
+      "peak": 44.617,
+      "visible": 5.3607,
+      "exit": "resting"
+    },
+    "surprised": {
+      "scene": "sour honey 1",
+      "at": 3.467,
+      "peak": 3.467,
+      "visible": 1.0688,
+      "exit": "curious"
+    },
+    "hopeful": {
+      "scene": "quiet meadow",
+      "at": 54.3,
+      "peak": 54.3,
+      "visible": 4.9766,
+      "exit": "resting"
+    },
+    "proud": {
+      "scene": "favorite 1",
+      "at": 4.233,
+      "peak": 4.433,
+      "visible": 0.6179,
+      "exit": "curious"
+    },
+    "giggling": {
+      "scene": "quick reversals",
+      "at": 0.217,
+      "peak": 0.317,
+      "visible": 0.4843,
+      "exit": "content"
+    },
+    "dreaming": {
+      "scene": "snooze, then a longer stroke",
+      "at": 89.217,
+      "peak": 89.217,
+      "visible": 17.702,
+      "exit": "touch"
+    }
+  },
+  "checks": {
+    "visits": [
+      [
+        "up",
+        "follow"
+      ],
+      [
+        "meet",
+        "tuck"
+      ],
+      [
+        "side",
+        "rest"
+      ]
+    ],
+    "crownAndCancel": true,
+    "sleep": true,
+    "turnSplitOrbitWithdraw": true,
+    "heldCheekAndAnswer": true,
+    "heldPieceReentryAndCancel": true,
+    "postMealIdlesInterruptible": true
+  },
+  "summary": {
+    "cases": 18,
+    "bites": 42,
+    "pairs": 0
+  }
+}

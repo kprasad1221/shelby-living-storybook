@@ -1,0 +1,763 @@
+{
+  "poses": {
+    "happy": 1.977,
+    "delighted": 1.1071,
+    "sleepy": 9.0045,
+    "curious": 8.8401,
+    "affectionate": 3.3292,
+    "hopeful": 1.5206,
+    "bashful": 1.78,
+    "giggling": 0.504,
+    "content": 2.5994,
+    "proud": 0.5839,
+    "surprised": 0.9194,
+    "dreaming": 29.671
+  },
+  "ledger": {
+    "keys": {
+      "bus": "music",
+      "loop": true,
+      "loaded": true,
+      "started": 1,
+      "finished": 0,
+      "stopped": 0,
+      "skipped": 0,
+      "queued": 0
+    },
+    "guitar": {
+      "bus": "music",
+      "loop": true,
+      "loaded": true,
+      "started": 1,
+      "finished": 0,
+      "stopped": 0,
+      "skipped": 0,
+      "queued": 0
+    },
+    "breeze": {
+      "bus": "valley",
+      "loop": true,
+      "loaded": true,
+      "started": 1,
+      "finished": 0,
+      "stopped": 0,
+      "skipped": 0,
+      "queued": 0
+    },
+    "creek": {
+      "bus": "valley",
+      "loop": true,
+      "loaded": true,
+      "started": 1,
+      "finished": 0,
+      "stopped": 0,
+      "skipped": 0,
+      "queued": 0
+    },
+    "murmur": {
+      "bus": "voice",
+      "loop": false,
+      "loaded": true,
+      "started": 2,
+      "finished": 2,
+      "stopped": 0,
+      "skipped": 0,
+      "queued": 0
+    },
+    "question": {
+      "bus": "voice",
+      "loop": false,
+      "loaded": true,
+      "started": 2,
+      "finished": 2,
+      "stopped": 0,
+      "skipped": 0,
+      "queued": 0
+    },
+    "chuckle": {
+      "bus": "voice",
+      "loop": false,
+      "loaded": true,
+      "started": 1,
+      "finished": 1,
+      "stopped": 0,
+      "skipped": 0,
+      "queued": 0
+    },
+    "peep": {
+      "bus": "voice",
+      "loop": false,
+      "loaded": true,
+      "started": 2,
+      "finished": 2,
+      "stopped": 0,
+      "skipped": 0,
+      "queued": 0
+    },
+    "snooze": {
+      "bus": "voice",
+      "loop": false,
+      "loaded": true,
+      "started": 1,
+      "finished": 1,
+      "stopped": 0,
+      "skipped": 0,
+      "queued": 0
+    },
+    "sniff": {
+      "bus": "voice",
+      "loop": false,
+      "loaded": true,
+      "started": 2,
+      "finished": 2,
+      "stopped": 0,
+      "skipped": 0,
+      "queued": 0
+    },
+    "breath": {
+      "bus": "voice",
+      "loop": false,
+      "loaded": true,
+      "started": 1,
+      "finished": 1,
+      "stopped": 0,
+      "skipped": 0,
+      "queued": 0
+    },
+    "bird": {
+      "bus": "valley",
+      "loop": false,
+      "loaded": true,
+      "started": 2,
+      "finished": 2,
+      "stopped": 0,
+      "skipped": 0,
+      "queued": 0
+    },
+    "whoom": {
+      "bus": "valley",
+      "loop": false,
+      "loaded": true,
+      "started": 8,
+      "finished": 7,
+      "stopped": 0,
+      "skipped": 0,
+      "queued": 0
+    },
+    "petal": {
+      "bus": "valley",
+      "loop": false,
+      "loaded": true,
+      "started": 1,
+      "finished": 1,
+      "stopped": 0,
+      "skipped": 0,
+      "queued": 0
+    },
+    "whole": {
+      "bus": "touch",
+      "loop": false,
+      "loaded": true,
+      "started": 2,
+      "finished": 2,
+      "stopped": 0,
+      "skipped": 0,
+      "queued": 0
+    },
+    "morsel": {
+      "bus": "touch",
+      "loop": false,
+      "loaded": true,
+      "started": 2,
+      "finished": 2,
+      "stopped": 0,
+      "skipped": 0,
+      "queued": 0
+    },
+    "divide": {
+      "bus": "touch",
+      "loop": false,
+      "loaded": true,
+      "started": 1,
+      "finished": 1,
+      "stopped": 0,
+      "skipped": 0,
+      "queued": 0
+    },
+    "second": {
+      "bus": "touch",
+      "loop": false,
+      "loaded": true,
+      "started": 2,
+      "finished": 2,
+      "stopped": 0,
+      "skipped": 0,
+      "queued": 0
+    },
+    "brush": {
+      "bus": "touch",
+      "loop": false,
+      "loaded": true,
+      "started": 1,
+      "finished": 1,
+      "stopped": 0,
+      "skipped": 0,
+      "queued": 0
+    },
+    "glide": {
+      "bus": "touch",
+      "loop": false,
+      "loaded": true,
+      "started": 1,
+      "finished": 1,
+      "stopped": 0,
+      "skipped": 0,
+      "queued": 0
+    },
+    "cotton": {
+      "bus": "touch",
+      "loop": false,
+      "loaded": true,
+      "started": 1,
+      "finished": 1,
+      "stopped": 0,
+      "skipped": 0,
+      "queued": 0
+    },
+    "honey": {
+      "bus": "touch",
+      "loop": false,
+      "loaded": true,
+      "started": 1,
+      "finished": 1,
+      "stopped": 0,
+      "skipped": 0,
+      "queued": 0
+    }
+  },
+  "audible": {
+    "keys": 0.0002633478434290737,
+    "guitar": 0.0003607019316405058,
+    "breeze": 0.0009036116534844041,
+    "creek": 0.0013099040370434523,
+    "whoom": 0.0046012913808226585,
+    "bird": 0.0007024173391982913,
+    "peep": 0.0002285906084580347,
+    "brush": 0.00036910391645506024,
+    "glide": 0.0002911124029196799,
+    "murmur": 0.0003062839969061315,
+    "cotton": 0.0010973375756293535,
+    "question": 0.0005034856148995459,
+    "chuckle": 0.00027189889806322753,
+    "breath": 0.000397455005440861,
+    "whole": 0.010943600907921791,
+    "sniff": 0.0010033439612016082,
+    "honey": 0.018518678843975067,
+    "divide": 0.0014542159624397755,
+    "morsel": 0.011915944516658783,
+    "second": 0.004872082732617855,
+    "petal": 0.0010539620416238904,
+    "snooze": 0.003320113057270646
+  },
+  "caption": "12 of 12 looks \u00b7 22 of 22 sounds",
+  "idles": [
+    "flower",
+    "visitor",
+    "daisy",
+    "inspection",
+    "petal",
+    "butterfly",
+    "breeze",
+    "ticklish petal",
+    "yawn",
+    "nap"
+  ],
+  "handFed": 1,
+  "bites": 4,
+  "events": [
+    {
+      "at": 0.484,
+      "id": 0,
+      "event": "sound",
+      "name": "whoom",
+      "bus": "valley",
+      "gain": 0.1688857196778945,
+      "delay": 0,
+      "rate": 0.92,
+      "variants": [
+        1
+      ],
+      "result": "scheduled"
+    },
+    {
+      "at": 1.807,
+      "id": 0,
+      "event": "sound",
+      "name": "bird",
+      "bus": "valley",
+      "gain": 0.087,
+      "delay": 0,
+      "rate": 1.05,
+      "variants": [
+        1
+      ],
+      "result": "scheduled"
+    },
+    {
+      "at": 1.935,
+      "id": 1,
+      "event": "sound",
+      "name": "whoom",
+      "bus": "valley",
+      "gain": 0.18150051479975357,
+      "delay": 0,
+      "rate": 0.92,
+      "variants": [
+        1
+      ],
+      "result": "scheduled"
+    },
+    {
+      "at": 2.498,
+      "id": 1,
+      "event": "sound",
+      "name": "peep",
+      "bus": "voice",
+      "gain": 0.34,
+      "delay": 0,
+      "rate": 1,
+      "variants": [
+        0.965,
+        1,
+        1.035
+      ],
+      "result": "scheduled"
+    },
+    {
+      "at": 5.696,
+      "id": 2,
+      "event": "sound",
+      "name": "brush",
+      "bus": "touch",
+      "gain": 0.06530858320447684,
+      "delay": 0,
+      "rate": 0.8947180431421135,
+      "variants": [
+        1
+      ],
+      "result": "scheduled"
+    },
+    {
+      "at": 6.2,
+      "id": 2,
+      "event": "sound",
+      "name": "glide",
+      "bus": "touch",
+      "gain": 0.13,
+      "delay": 0,
+      "rate": 0.95,
+      "variants": [
+        1
+      ],
+      "result": "scheduled"
+    },
+    {
+      "at": 6.2,
+      "id": 2,
+      "event": "sound",
+      "name": "cotton",
+      "bus": "touch",
+      "gain": 0.22,
+      "delay": 0.165,
+      "rate": 1,
+      "variants": [
+        1
+      ],
+      "result": "scheduled"
+    },
+    {
+      "at": 6.2,
+      "id": 2,
+      "event": "sound",
+      "name": "murmur",
+      "bus": "voice",
+      "gain": 0.405,
+      "delay": 0.09,
+      "rate": 1.035,
+      "variants": [
+        0.965,
+        1,
+        1.035
+      ],
+      "result": "scheduled"
+    },
+    {
+      "at": 9.603,
+      "id": 2,
+      "event": "sound",
+      "name": "question",
+      "bus": "voice",
+      "gain": 0.32,
+      "delay": 0,
+      "rate": 1.0608749999999998,
+      "variants": [
+        0.965,
+        1,
+        1.035
+      ],
+      "result": "scheduled"
+    },
+    {
+      "at": 10.061,
+      "id": 2,
+      "event": "sound",
+      "name": "whoom",
+      "bus": "valley",
+      "gain": 0.15827197376791977,
+      "delay": 0,
+      "rate": 0.92,
+      "variants": [
+        1
+      ],
+      "result": "scheduled"
+    },
+    {
+      "at": 12.584,
+      "id": 3,
+      "event": "sound",
+      "name": "chuckle",
+      "bus": "voice",
+      "gain": 0.36,
+      "delay": 0,
+      "rate": 0.965,
+      "variants": [
+        0.965,
+        1,
+        1.035
+      ],
+      "result": "scheduled"
+    },
+    {
+      "at": 17.826,
+      "id": 4,
+      "event": "sound",
+      "name": "breath",
+      "bus": "voice",
+      "gain": 0.165,
+      "delay": 0,
+      "rate": 1,
+      "variants": [
+        0.965,
+        1,
+        1.035
+      ],
+      "result": "scheduled"
+    },
+    {
+      "at": 25.43,
+      "id": 6,
+      "event": "sound",
+      "name": "whoom",
+      "bus": "valley",
+      "gain": 0.16122719111466857,
+      "delay": 0,
+      "rate": 0.92,
+      "variants": [
+        1
+      ],
+      "result": "scheduled"
+    },
+    {
+      "at": 27.425,
+      "id": 7,
+      "event": "sound",
+      "name": "whole",
+      "bus": "touch",
+      "gain": 0.39,
+      "delay": 0,
+      "rate": 0.89,
+      "variants": [
+        1
+      ],
+      "result": "scheduled"
+    },
+    {
+      "at": 29.002,
+      "id": 7,
+      "event": "sound",
+      "name": "peep",
+      "bus": "voice",
+      "gain": 0.31,
+      "delay": 0,
+      "rate": 1.04,
+      "variants": [
+        0.965,
+        1,
+        1.035
+      ],
+      "result": "scheduled"
+    },
+    {
+      "at": 29.198,
+      "id": 7,
+      "event": "sound",
+      "name": "bird",
+      "bus": "valley",
+      "gain": 0.087,
+      "delay": 0,
+      "rate": 1.05,
+      "variants": [
+        1
+      ],
+      "result": "scheduled"
+    },
+    {
+      "at": 32.225,
+      "id": 9,
+      "event": "sound",
+      "name": "whole",
+      "bus": "touch",
+      "gain": 0.39,
+      "delay": 0,
+      "rate": 1.035,
+      "variants": [
+        1
+      ],
+      "result": "scheduled"
+    },
+    {
+      "at": 32.225,
+      "id": 9,
+      "event": "sound",
+      "name": "sniff",
+      "bus": "voice",
+      "gain": 0.32,
+      "delay": 0.4392,
+      "rate": 0.8492,
+      "variants": [
+        0.965,
+        1,
+        1.035
+      ],
+      "result": "scheduled"
+    },
+    {
+      "at": 34.064,
+      "id": 9,
+      "event": "sound",
+      "name": "question",
+      "bus": "voice",
+      "gain": 0.28,
+      "delay": 0,
+      "rate": 0.965,
+      "variants": [
+        0.965,
+        1,
+        1.035
+      ],
+      "result": "scheduled"
+    },
+    {
+      "at": 34.13,
+      "id": 9,
+      "event": "sound",
+      "name": "whoom",
+      "bus": "valley",
+      "gain": 0.162875956187931,
+      "delay": 0,
+      "rate": 0.92,
+      "variants": [
+        1
+      ],
+      "result": "scheduled"
+    },
+    {
+      "at": 37.184,
+      "id": 11,
+      "event": "sound",
+      "name": "honey",
+      "bus": "touch",
+      "gain": 0.335,
+      "delay": 0.09,
+      "rate": 0.92,
+      "variants": [
+        1
+      ],
+      "result": "scheduled"
+    },
+    {
+      "at": 38.924,
+      "id": 12,
+      "event": "sound",
+      "name": "divide",
+      "bus": "touch",
+      "gain": 0.33,
+      "delay": 0,
+      "rate": 0.94,
+      "variants": [
+        1
+      ],
+      "result": "scheduled"
+    },
+    {
+      "at": 41.478,
+      "id": 13,
+      "event": "sound",
+      "name": "morsel",
+      "bus": "touch",
+      "gain": 0.315,
+      "delay": 0,
+      "rate": 0.945,
+      "variants": [
+        1
+      ],
+      "result": "scheduled"
+    },
+    {
+      "at": 41.478,
+      "id": 13,
+      "event": "sound",
+      "name": "second",
+      "bus": "touch",
+      "gain": 0.22995,
+      "delay": 1.0828999999999998,
+      "rate": 0.91,
+      "variants": [
+        1
+      ],
+      "result": "scheduled"
+    },
+    {
+      "at": 41.859,
+      "id": 13,
+      "event": "sound",
+      "name": "whoom",
+      "bus": "valley",
+      "gain": 0.1544921022118099,
+      "delay": 0,
+      "rate": 0.92,
+      "variants": [
+        1
+      ],
+      "result": "scheduled"
+    },
+    {
+      "at": 44.521,
+      "id": 14,
+      "event": "sound",
+      "name": "morsel",
+      "bus": "touch",
+      "gain": 0.315,
+      "delay": 0,
+      "rate": 0.986,
+      "variants": [
+        1
+      ],
+      "result": "scheduled"
+    },
+    {
+      "at": 44.521,
+      "id": 14,
+      "event": "sound",
+      "name": "second",
+      "bus": "touch",
+      "gain": 0.22995,
+      "delay": 1.0828999999999998,
+      "rate": 0.91,
+      "variants": [
+        1
+      ],
+      "result": "scheduled"
+    },
+    {
+      "at": 45.875,
+      "id": 14,
+      "event": "sound",
+      "name": "murmur",
+      "bus": "voice",
+      "gain": 0.345,
+      "delay": 0,
+      "rate": 0.9987749999999999,
+      "variants": [
+        0.965,
+        1,
+        1.035
+      ],
+      "result": "scheduled"
+    },
+    {
+      "at": 55.424,
+      "id": 14,
+      "event": "sound",
+      "name": "petal",
+      "bus": "valley",
+      "gain": 0.265,
+      "delay": 0,
+      "rate": 1,
+      "variants": [
+        1
+      ],
+      "result": "scheduled"
+    },
+    {
+      "at": 55.424,
+      "id": 14,
+      "event": "sound",
+      "name": "sniff",
+      "bus": "voice",
+      "gain": 0.3,
+      "delay": 0.14,
+      "rate": 1.102275,
+      "variants": [
+        0.965,
+        1,
+        1.035
+      ],
+      "result": "scheduled"
+    },
+    {
+      "at": 71.451,
+      "id": 14,
+      "event": "sound",
+      "name": "whoom",
+      "bus": "valley",
+      "gain": 0.1611202614470575,
+      "delay": 0,
+      "rate": 0.92,
+      "variants": [
+        1
+      ],
+      "result": "scheduled"
+    },
+    {
+      "at": 95.584,
+      "id": 14,
+      "event": "sound",
+      "name": "snooze",
+      "bus": "voice",
+      "gain": 0.21,
+      "delay": 0,
+      "rate": 1.035,
+      "variants": [
+        0.965,
+        1,
+        1.035
+      ],
+      "result": "scheduled"
+    },
+    {
+      "at": 119.842,
+      "id": 14,
+      "event": "sound",
+      "name": "whoom",
+      "bus": "valley",
+      "gain": 0.15833372107282634,
+      "delay": 0,
+      "rate": 0.92,
+      "variants": [
+        1
+      ],
+      "result": "scheduled"
+    }
+  ]
+}

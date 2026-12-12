@@ -1,0 +1,44 @@
+{
+  "minSeconds": 0.16,
+  "minSignal": 0.0002,
+  "poses": [
+    "happy",
+    "delighted",
+    "sleepy",
+    "curious",
+    "affectionate",
+    "hopeful",
+    "bashful",
+    "giggling",
+    "content",
+    "proud",
+    "surprised",
+    "dreaming"
+  ],
+  "loops": [
+    "keys",
+    "guitar",
+    "breeze",
+    "creek"
+  ],
+  "cues": [
+    "murmur",
+    "question",
+    "chuckle",
+    "peep",
+    "snooze",
+    "sniff",
+    "breath",
+    "bird",
+    "whoom",
+    "petal",
+    "whole",
+    "morsel",
+    "divide",
+    "second",
+    "brush",
+    "glide",
+    "cotton",
+    "honey"
+  ]
+}

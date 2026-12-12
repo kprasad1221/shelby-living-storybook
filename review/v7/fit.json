@@ -1,0 +1,61 @@
+{
+  "referenceFit": {
+    "method": "Alpha-mask outlines at equal height. Horizontal translation only; no anisotropic scaling. The watercolor side pose is oblique.",
+    "views": {
+      "front": {
+        "heightNormalizedContourOverlap": {
+          "v6": 0.7799,
+          "v7": 0.9151
+        },
+        "fullWidthOverHeight": {
+          "watercolor": 1.0,
+          "v6": 0.826,
+          "v7": 0.988
+        }
+      },
+      "hero": {
+        "heightNormalizedContourOverlap": {
+          "v6": 0.7416,
+          "v7": 0.8027
+        },
+        "fullWidthOverHeight": {
+          "watercolor": 1.032,
+          "v6": 0.832,
+          "v7": 0.904
+        }
+      },
+      "oblique60": {
+        "heightNormalizedContourOverlap": {
+          "v6": 0.7312,
+          "v7": 0.775
+        },
+        "fullWidthOverHeight": {
+          "watercolor": 1.226,
+          "v6": 0.999,
+          "v7": 1.046
+        }
+      },
+      "profile": {
+        "heightNormalizedContourOverlap": {
+          "v6": 0.7472,
+          "v7": 0.7875
+        },
+        "fullWidthOverHeight": {
+          "watercolor": 1.226,
+          "v6": 1.076,
+          "v7": 1.195
+        }
+      }
+    }
+  },
+  "mantleTopology": {
+    "weldedVertices": 18912,
+    "triangles": 37820,
+    "edges": 56730,
+    "connectedComponents": 1,
+    "openEdges": 0,
+    "nonmanifoldEdges": 0,
+    "degenerateTriangles": 0,
+    "eulerCharacteristic": 2
+  }
+}

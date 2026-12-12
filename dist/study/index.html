@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#f7e9c9"><title>Cuddle Warriors · Local workshop</title>
+<meta name="description" content="A little 3D picnic with Shelby. Pat her crown, share a honey berry and stay for the butterfly.">
+<meta property="og:title" content="Pet Shelby · Valley Windworks">
+<meta property="og:description" content="Stay for one more pat. A tiny interactive picnic from Pixel Rhythms Labs.">
+<meta property="og:type" content="website">
+<link rel="stylesheet" href="study.css"></head>
+<body><main id="world">
+<div id="stage"><canvas id="scene" tabindex="0" aria-label="Shelby on her picnic blanket. Touch her to play, or drag the meadow to look around." aria-describedby="helptext"></canvas></div>
+<div id="speech" hidden aria-hidden="true"><span id="letters"></span></div>
+<div id="spoken" class="visually-hidden" aria-live="polite"></div>
+<svg id="ink" hidden viewBox="0 0 72 62" aria-hidden="true">
+ <path class="heart" d="M32 51Q-2 34 12 16Q22 7 32 22Q47 4 55 19Q62 34 32 51Z" fill="#dd6474"/>
+ <path class="heart" d="M17 23Q19 18 23 20" stroke="#fff9e6" stroke-width="3"/>
+ <path class="spark" d="M25 7Q26 28 42 29Q25 33 25 52Q23 34 8 31Q23 27 25 7Z" fill="#ffd478"/>
+ <path class="joy" d="M12 36L5 21M27 31L29 11M39 37L51 25" stroke="#9c523e" stroke-width="4.8"/>
+ <path d="M54 3Q54 16 64 16Q54 18 54 29Q52 17 43 16Q52 15 54 3Z" fill="#fff4b1"/>
+</svg>
+<div id="ready-ring" aria-hidden="true" hidden></div>
+<div id="status">Arriving at Windworks…</div>
+<div class="overlay" id="tools">
+<button id="help" title="How to play" aria-label="How to play"><svg viewBox="0 0 24 24"><path d="M3 5Q7 3 12 6Q17 3 21 5V19Q17 17 12 20Q7 17 3 19Z M12 6V20"/></svg></button>
+<button id="sound" aria-label="Turn sound on" aria-pressed="false" title="Sound"><svg viewBox="0 0 24 24"><path d="M9 17V6L20 3V14 M9 9L20 6"/><ellipse cx="6" cy="17.6" rx="3" ry="2.25"/><ellipse cx="17" cy="14.6" rx="3" ry="2.25"/><path id="muted" d="M3 3L21 21"/></svg></button>
+<button id="home" title="Return to the opening view" aria-label="Return to opening view"><svg viewBox="0 0 24 24"><path d="M4 9A8.4 8.4 0 1 1 4.8 16M4 4V10H10"/><circle cx="12" cy="12" r="2.5"/></svg></button>
+<button id="full" aria-label="Full screen" title="Full screen"><svg viewBox="0 0 24 24"><path d="M9 4H4V9 M15 4H20V9 M4 15V20H9 M20 15V20H15"/></svg></button>
+</div>
+<div id="caption" class="visually-hidden" aria-live="polite"></div>
+<div class="overlay" id="bottom">
+<div id="tray" hidden>
+<div class="row"><div id="flavors" role="group" aria-label="Berry flavor"><button data-flavor="fresh" aria-pressed="true">Fresh</button><button data-flavor="sour" aria-pressed="false">Sour</button><button data-flavor="favorite" aria-pressed="false">Favorite</button></div>
+<button id="honey" aria-pressed="false"><svg viewBox="0 0 24 24"><path d="M12 2Q10 6 6 12A7 7 0 1 0 18 12Q14 6 12 2Z" fill="#efb73a"/><path d="M9 14Q8.5 16 10 17" stroke="white"/></svg>Honey</button></div>
+<div class="row"><button id="split" title="Cut into halves or small pieces">Halve</button>
+<button id="turn" aria-label="Rotate berry" title="Rotate berry">↻</button>
+<button id="offer">Offer berry</button></div></div>
+<div class="dock" aria-label="Interactions" role="group">
+<button id="pet" aria-pressed="true">Pet</button>
+<button id="berry" aria-pressed="false">Berry</button>
+</div></div>
+<dialog id="book">
+<button aria-label="Close" id="close">×</button>
+<span>Valley Windworks</span><h1>One more pat?</h1>
+<div id="helptext">
+<p><b>Pet</b> Tap her crown, stroke a cheek, or hold still and let her lean in. Try a slow tummy rub, then wiggle back and forth for a tickle.</p>
+<div class="examples" role="group" aria-label="Try a touch"><button data-touch="head">Crown</button><button data-touch="cheek">Cheek</button><button data-touch="nose">Nose</button><button data-touch="chin">Chin</button><button data-touch="back">Back</button><button data-touch="tummy">Tickle</button></div>
+<p><b>Berry</b> Choose a berry, split it or add honey. Drag it to her lip and pause as the ring fills, let go nearby, or tap <em>Offer</em>. Tap to turn a piece. Pick another from the napkin. <em>Withdraw</em> lets her wait.</p>
+<p><b>Explore</b> Drag the meadow to look around. Scroll or pinch to zoom. Double-tap the grass to come home.</p>
+<label class="word-choice"><input type="checkbox" id="hide-words"> Hide story bubbles and ink</label>
+<details id="diary"><summary>This visit · looks and sounds</summary>
+<p id="visit-count"></p><p>These notes last until you reload. A look counts once its expression holds for a moment. Short sounds count when they finish and loops when they start. Your volume and device affect what you hear.</p>
+<b>Looks</b><p id="look-list"></p>
+<b>Played</b><p id="heard-list"></p>
+<b>Still to hear</b><p id="missing-list"></p>
+<p id="load-state"></p>
+<p>Try staying still through the daisy, butterfly and a nap. Offer a whole favorite berry for her proud look. Lift your hand after a cheek stroke and wait for the little rising question.</p>
+</details>
+<details><summary>Listen between the turns</summary>
+<div id="mix">
+<p>Use the music note to turn sound on. Bring the creek closer, or listen to Shelby on her own.</p>
+<label>Shelby<input data-bus="voice" type="range" min="0" max="100"></label>
+<label>Touch &amp; food<input data-bus="touch" type="range" min="0" max="100"></label>
+<label>Valley<input data-bus="valley" type="range" min="0" max="100"></label>
+<label>Music<input data-bus="music" type="range" min="0" max="100"></label>
+<div><button data-quiet>Effects only</button><button data-full>Full picnic</button></div>
+<p>Recorded sounds and music made with Daydream.</p>
+</div></details>
+<details><summary>Keyboard</summary><p>Use arrows to orbit, + and − to zoom, and Home to reset. Press P for a pat, C for cheek, T for tummy, B for berry, Enter to offer, Escape to withdraw and M for sound.</p></details>
+</div>
+<p class="craft"><a href="https://github.com/kprasad1221/shelby-living-storybook/tree/cuddle-warriors" target="_blank" rel="noopener noreferrer">Make a 3D companion</a></p>
+<p class="byline">Workshop edition · Pixel Rhythms Labs. Generated test tones and a study background. Built with Three.js.</p>
+</dialog><div id="message" role="status"></div>
+</main><script type="module" src="meadow.js"></script></body></html>
