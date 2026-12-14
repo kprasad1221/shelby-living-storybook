@@ -1,0 +1,4 @@
+interface:
+  display_name: "Design Companion Interactions"
+  short_description: "Route gestures into interruptible three-level replies"
+  default_prompt: "Use $design-companion-interactions to give pats and treats independent levels and responsive exits."

@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>One more? · Expressive 3D Companions</title>
+<link rel="stylesheet" href="./study.css">
+<main>
+  <header><span>Pixel Rhythms Labs</span><span>Companion studies &nbsp; / &nbsp; 09</span></header>
+  <h1>One more?</h1>
+  <p class="intro">Meet Pip. Give the same gesture three turns, then wait a little.</p>
+  <section id="stage" aria-label="Pip in the clover">
+    <canvas aria-label="Pip, a little golden companion with a pair of leaves. Try the leaves or nose." role="img"></canvas>
+    <canvas id="accent" aria-hidden="true" hidden></canvas>
+    <div id="speech" aria-hidden="true" hidden><svg aria-hidden="true"><path></path></svg><div id="ink"></div></div>
+    <p id="problem" hidden>Run <code>npm run vendor</code> at the workshop root and serve that folder over HTTP. Use a browser with WebGL2 enabled.</p>
+    <p id="spoken" role="status" aria-atomic="true"></p>
+  </section>
+  <div id="strip" aria-hidden="true"></div>
+  <div class="actions">
+    <button data-go="crown">Pat the leaves</button>
+    <button data-go="nose">Boop the nose</button>
+    <button data-go="berry">Offer berry</button>
+  </div>
+  <section class="notes">
+    <p id="line">Waiting in the clover</p>
+    <div class="options">
+      <label><input type="checkbox" id="words" checked> Speech</label>
+      <label><input type="checkbox" id="still"> Less motion</label>
+      <button id="reset">Reset visit</button>
+    </div>
+  </section>
+  <details><summary>What to watch</summary>
+    <p>Follow the feet through the third leaf pat. Tap again during the dance, then change to the nose. Each spot remembers its own level. A new target can interrupt an unfinished ending.</p>
+    <p>Withdraw the berry before contact and offer it again. A double nibble still counts as one piece. Try two berries, then give Pip a few quiet seconds.</p>
+    <p>Hide speech and reset. The same gestures still give the same movements. Try leaving the page for a moment during a hop.</p>
+  </details>
+</main>
+<script type="module">
+import('./scene.mjs').catch(error=>{
+  document.querySelector('#problem').hidden=false
+  console.error(error)
+})
+</script>
+</html>

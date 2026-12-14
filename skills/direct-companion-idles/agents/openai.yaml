@@ -1,0 +1,4 @@
+interface:
+  display_name: "Direct Companion Idles"
+  short_description: "Give rest, curiosity and attention a history"
+  default_prompt: "Use $direct-companion-idles to change how my companion greets the same flower after a meal."

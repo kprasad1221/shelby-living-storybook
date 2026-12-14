@@ -9,6 +9,8 @@
   "scripts": {
     "vendor": "node tools/vendor.mjs",
     "start": "python3 -m http.server 8080 --bind 127.0.0.1 --directory dist/study",
-    "test": "node tools/check_companion.mjs && cd skills/companion-playtesting && node scripts/check-visit.mjs --test && node scripts/check-visit.mjs example.json ../../review/v12/audit.json && node scripts/check-visit.mjs example.json ../../review/v12/signal.json"
+    "one-more": "python3 -m http.server 8081 --bind 127.0.0.1",
+    "test:skills": "node --test",
+    "test": "npm run test:skills && node tools/check_companion.mjs && cd skills/companion-playtesting && node scripts/check-visit.mjs --test && node scripts/check-visit.mjs example.json ../../review/v12/audit.json && node scripts/check-visit.mjs example.json ../../review/v12/signal.json"
   }
 }

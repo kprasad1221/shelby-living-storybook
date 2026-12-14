@@ -1,0 +1,4 @@
+interface:
+  display_name: "Vary Companion Reactions"
+  short_description: "Rotate reactions after their key moments reach the screen"
+  default_prompt: "Use $vary-companion-reactions to keep unseen endings available when the player interrupts."

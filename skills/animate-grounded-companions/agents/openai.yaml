@@ -1,0 +1,4 @@
+interface:
+  display_name: "Animate Grounded Companions"
+  short_description: "Coordinate weight, gaze, blinks and follow-through"
+  default_prompt: "Use $animate-grounded-companions to turn a rocking dance into planted steps and a steady look."

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Letter Companion Speech"
+  short_description: "Time and place expressive bubbles around a moving face"
+  default_prompt: "Use $letter-companion-speech to keep my character’s words readable as the camera turns."

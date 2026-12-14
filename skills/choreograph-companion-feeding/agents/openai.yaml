@@ -1,0 +1,4 @@
+interface:
+  display_name: "Choreograph Companion Feeding"
+  short_description: "Synchronize bites, cheekfuls, portions and lasting crumbs"
+  default_prompt: "Use $choreograph-companion-feeding to stage two small nibbles on one piece of fruit."
